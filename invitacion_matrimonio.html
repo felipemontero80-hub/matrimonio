@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Invitación de Matrimonio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Trebuchet MS', sans-serif;
+      color: white;
+      text-align: center;
+      background: rgba(0,0,0,0.8) url('https://i.ibb.co/8MDcJ8B/galaxy-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+    .overlay {
+      background-color: rgba(0,0,0,0.6);
+      padding: 40px;
+      border-radius: 20px;
+      margin: 40px auto;
+      max-width: 600px;
+    }
+    h1 {
+      font-size: 2.5em;
+    }
+    .details {
+      margin-top: 20px;
+      font-size: 1.2em;
+    }
+    button, a.option {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      border: none;
+      background: #ffcc00;
+      color: black;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    button:hover, a.option:hover {
+      transform: scale(1.1);
+    }
+    .cat-dino {
+      position: absolute;
+      width: 100px;
+      animation: move 20s linear infinite;
+    }
+    @keyframes move {
+      0% {left: -150px; top: 10%;}
+      25% {left: 30%; top: 40%;}
+      50% {left: 70%; top: 20%;}
+      75% {left: 40%; top: 60%;}
+      100% {left: 110%; top: 30%;}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="overlay">
+    <h1>✨ Fernanda & Felipe se casan ✨</h1>
+    <p>y quieren que celebres este día con ellos</p>
+
+    <div class="details">
+      <p><strong>📍 Lugar:</strong> La Finestra, Av. Irarrázaval 3465, Ñuñoa</p>
+      <p><strong>🕑 Hora:</strong> 14:00 hrs</p>
+    </div>
+
+    <div style="margin:20px;">
+      <button onclick="toggleMusic()">🎶 Música Cantina Star Wars</button>
+    </div>
+
+    <div style="margin-top:30px;">
+      <a class="option" href="https://forms.gle/CONFIRMACION" target="_blank">✅ Confirmar asistencia</a>
+    </div>
+
+    <div style="margin-top:20px;">
+      <p><strong>🎁 Regalo</strong></p>
+      <a class="option" href="https://link.20k" target="_blank">$20.000</a>
+      <a class="option" href="https://link.30k" target="_blank">$30.000</a>
+      <a class="option" href="https://link.50k" target="_blank">$50.000</a>
+    </div>
+  </div>
+
+  <img src="https://i.ibb.co/dG27q3C/cat-dino.png" class="cat-dino" style="animation-delay:0s;">
+  <img src="https://i.ibb.co/dG27q3C/cat-dino.png" class="cat-dino" style="animation-delay:5s;">
+  <img src="https://i.ibb.co/dG27q3C/cat-dino.png" class="cat-dino" style="animation-delay:10s;">
+
+  <audio id="cantinaMusic" loop>
+    <source src="https://www.myinstants.com/media/sounds/cantina-band.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const audio = document.getElementById('cantinaMusic');
+    function toggleMusic() {
+      if (audio.paused) {
+        audio.play();
+      } else {
+        audio.pause();
+      }
+    }
+  </script>
+
+</body>
+</html>
